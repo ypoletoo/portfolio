@@ -1,0 +1,33 @@
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #CB7087; /*Rosa escuro*/
+  --color-secondary: #EDBECA; /*Rosa médio*/
+  --color-accent: #FFD6DC /*Rosa claro*/ ;
+  --color-background: #FFF1E4 /*Amarelo*/;
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+html {
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+a {
+  cursor: pointer;
+}
