@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { Mail } from "lucide-react";
+import { imagePath } from "@/utils/imagePath";
 
 export default function Hero() {
   return (
@@ -81,7 +82,7 @@ export default function Hero() {
 
         <div className="relative min-h-90 md:min-h-full">
           <Image
-            src="/img/patixa.jpeg"
+            src={imagePath("/img/yas.jpeg")}
             alt="Yasmin - Desenvolvedora Full Stack"
             fill
             priority
